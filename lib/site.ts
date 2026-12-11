@@ -4,7 +4,7 @@
 import { nutritionOf, type Nutrition, type Recipe } from "./nutrition";
 
 export const BRAND = "Sawan Fresh Bowl";
-export const CITY = "Itarsi";
+export const CITY = "Indore";
 
 /** WhatsApp number in international format, digits only (e.g. 919876543210). */
 export const WHATSAPP_NUMBER = (
@@ -81,7 +81,7 @@ const MENU_INPUT: readonly Omit<MenuItem, "nutrition">[] = [
     category: "fruit",
     diet: "veg",
     name: "Regular Bowl",
-    price: 50,
+    price: 119,
     emoji: "🥗",
     weight: "250 g",
     desc: "Papaya, banana, apple, guava and pomegranate",
@@ -96,7 +96,7 @@ const MENU_INPUT: readonly Omit<MenuItem, "nutrition">[] = [
     category: "fruit",
     diet: "veg",
     name: "Premium Bowl",
-    price: 99,
+    price: 209,
     emoji: "🍇",
     weight: "350 g",
     desc: "Kiwi, grapes, pomegranate, dates and seasonal fruits",
@@ -111,7 +111,7 @@ const MENU_INPUT: readonly Omit<MenuItem, "nutrition">[] = [
     category: "fruit",
     diet: "veg",
     name: "Fruit Chaat",
-    price: 40,
+    price: 99,
     emoji: "🍋",
     weight: "200 g",
     desc: "Mixed fruits with chaat masala, black salt and lemon",
@@ -122,13 +122,13 @@ const MENU_INPUT: readonly Omit<MenuItem, "nutrition">[] = [
     tagColor: "bg-green-600",
   },
 
-  // ---- Gym diet meals (prices are placeholders: confirm before launch) ----
+  // ---- Gym diet meals ----
   {
     id: "protein-oats",
     category: "gym",
     diet: "veg",
     name: "Protein Oats Bowl",
-    price: 99,
+    price: 199,
     emoji: "🥣",
     desc: "Chocolate oats topped with pomegranate, mixed seeds, dark chocolate and dry fruits",
     recipe: [["oats", 50], ["tonedMilk", 200], ["cocoaPowder", 5], ["pomegranate", 30], ["mixedSeeds", 15], ["darkChocolate", 10], ["almonds", 10], ["raisins", 5]],
@@ -142,7 +142,7 @@ const MENU_INPUT: readonly Omit<MenuItem, "nutrition">[] = [
     category: "gym",
     diet: "veg",
     name: "Peanut Butter Banana Sandwich",
-    price: 69,
+    price: 119,
     emoji: "🥪",
     desc: "Toasted in clarified butter (ghee) with peanut butter and fresh banana slices",
     recipe: [["wholeWheatBread", 60], ["peanutButter", 30], ["banana", 60], ["ghee", 5]],
@@ -156,7 +156,7 @@ const MENU_INPUT: readonly Omit<MenuItem, "nutrition">[] = [
     category: "gym",
     diet: "veg",
     name: "Mixed Sprouts Bowl",
-    price: 49,
+    price: 99,
     emoji: "🌱",
     desc: "Sprouted moong and chana with onion, tomato, cucumber and lemon",
     recipe: [["moongDry", 30], ["blackChanaDry", 25], ["onion", 30], ["tomato", 40], ["cucumber", 40], ["lemonJuice", 5], ["spices", 2]],
@@ -170,7 +170,7 @@ const MENU_INPUT: readonly Omit<MenuItem, "nutrition">[] = [
     category: "gym",
     diet: "egg",
     name: "Khandwa-Style Egg Bhurji Bowl",
-    price: 79,
+    price: 129,
     emoji: "🍳",
     desc: "Boiled eggs cooked bhurji-style in clarified butter with Khandwa-style spices",
     recipe: [["eggBoiled", 150], ["ghee", 10], ["onion", 40], ["tomato", 40], ["spices", 5]],
@@ -184,7 +184,7 @@ const MENU_INPUT: readonly Omit<MenuItem, "nutrition">[] = [
     category: "gym",
     diet: "veg",
     name: "Soya Chunks Bowl",
-    price: 69,
+    price: 109,
     emoji: "🍲",
     desc: "Soya chunks sautéed in clarified butter with onion and spices",
     recipe: [["soyaChunksDry", 50], ["ghee", 10], ["onion", 40], ["tomato", 40], ["spices", 5]],
@@ -198,7 +198,7 @@ const MENU_INPUT: readonly Omit<MenuItem, "nutrition">[] = [
     category: "gym",
     diet: "veg",
     name: "Paneer Capsicum Bowl",
-    price: 99,
+    price: 169,
     emoji: "🧀",
     desc: "Paneer, onion and capsicum sautéed in clarified butter",
     recipe: [["paneer", 100], ["ghee", 10], ["onion", 50], ["capsicum", 60], ["spices", 5]],
@@ -212,7 +212,7 @@ const MENU_INPUT: readonly Omit<MenuItem, "nutrition">[] = [
     category: "gym",
     diet: "veg",
     name: "Black Chickpea Bowl",
-    price: 59,
+    price: 99,
     emoji: "🥘",
     desc: "Black chickpeas (kala chana) cooked in clarified butter with spices",
     recipe: [["blackChanaDry", 60], ["ghee", 10], ["onion", 30], ["tomato", 30], ["spices", 5]],
@@ -243,8 +243,8 @@ export const STARTING_PRICE = Math.min(...MENU.map((i) => i.price));
 const regularPrice = MENU.find((i) => i.id === "regular")!.price;
 export const SUBSCRIPTION = {
   bowls: 4,
-  price: 180,
-  savings: 4 * regularPrice - 180,
+  price: 419,
+  savings: 4 * regularPrice - 419,
 };
 
 /** Bowls (excluding chaat) needed to unlock the free-chaat launch offer. */
