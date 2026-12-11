@@ -40,11 +40,6 @@ export type MenuItem = {
   name: string;
   price: number;
   emoji: string;
-  /**
-   * Optional photo in /public/menu (e.g. "/menu/protein-oats.jpg").
-   * Use a landscape photo at least 2000px wide; 3840px for full 4K sharpness.
-   * Without one, the card shows the emoji.
-   */
   image?: string;
   weight?: string;
   desc: string;
